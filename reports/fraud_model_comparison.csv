@@ -1,0 +1,7 @@
+model,PR_AUC,Recall_at_90p_Precision,TP,FP,FN,TN
+DummyClassifier (most_frequent),0.0039,0.0,0,0,2145,553574
+Logistic Regression (unweighted),0.1648,0.0,0,237,2145,553337
+Logistic Regression (balanced),0.0433,0.0,1144,58087,1001,495487
+Linear SVM (balanced),0.0055,0.0,0,0,2145,553574
+Random Forest (balanced),0.6201,0.3366,1803,8280,342,545294
+LightGBM + SMOTE,0.8452,0.6951,1941,3439,204,550135
